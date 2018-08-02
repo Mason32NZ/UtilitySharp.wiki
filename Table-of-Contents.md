@@ -1,8 +1,6 @@
 **[StringHelper](#stringhelper)**  
 [CleanAndConvert](#cleanandconvert)  
 
-*Updated on 2/08/2018 for v2.1.0*
-
 ## StringHelper
 A static class that contains useful methods related to strings.
 ### CleanAndConvert
