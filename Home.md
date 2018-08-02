@@ -1,7 +1,7 @@
 # UtilitySharp 2.1.0
 ### Table of Contents
-**[StringHelper](#StringHelper)**  
-[CleanAndConvert](#CleanAndConvert)  
+**[StringHelper](#stringhelper)**  
+[CleanAndConvert](#cleanandconvert)  
 
 ## StringHelper
 A static class that contains useful methods related to strings.
