@@ -1,5 +1,22 @@
 **[StringHelper](#stringhelper)**  
 [CleanAndConvert](#cleanandconvert)  
+[ReplaceFirst](#replacefirst)  
+[ReplaceAllButFirst](#replaceallbutfirst)  
+[ReplaceTheNth](#replacethenth)  
+[IndexOfNth](#indexofnth)  
+[DateTimeFormatStringToRegex](#datetimeformatstringtoregex)  
+
+**[NumberHelper](#numberhelper)**  
+[NearlyEqual](#nearlyequal)  
+
+**[RandomHelper](#randomhelper)**  
+[RandomInt](#randomint)  
+[RandomFloat](#randomfloat)  
+[RandomDouble](#randomdouble)  
+[RandomDecimal](#randomdecimal)  
+[RandomLowerChar](#randomlowerchar)  
+[RandomUpperChar](#randomupperchar)  
+[RandomString](#randomstring)  
 
 ## StringHelper
 A static class that contains useful methods related to strings.
