@@ -1,7 +1,7 @@
-# UtilitySharp 2.1.0
-### Table of Contents
 **[StringHelper](#stringhelper)**  
 [CleanAndConvert](#cleanandconvert)  
+
+*Updated on 2/08/2018 for v2.1.0*
 
 ## StringHelper
 A static class that contains useful methods related to strings.
@@ -17,6 +17,7 @@ If you are not expecting a list the method will return the first valid instance.
 ```csharp
 StringHelper.CleanAndConvert<int>("I would give it a 5 out of 10.");
 ```  
+For booleans it considers `true`, `T`, `yes`, `Y`, and `1` as true, and `false`, `F`, `no`, `N`, and `0` as false. It is also case insensitive.
 
 **Arguments**  
 1. **T** - Support types are: `short`, `short?`, `int`, `int?`, `long`, `long?`, `ushort`, `ushort?`, `uint`, `uint?`, `ulong`, `ulong?`, `float`, `float?`, `double`, `double?`, `decimal`, `decimal?`, `string`, `DateTime`, `DateTime?`, `bool`, `bool?`, `List<short>`, `List<int>`, `List<long>`, `List<ushort>`, `List<uint>`, `List<ulong>`, `List<float>`, `List<double>`, `List<decimal>`, `List<DateTime>`, and `List<bool>`.
