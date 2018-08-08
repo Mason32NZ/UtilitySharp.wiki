@@ -5,17 +5,21 @@
 [ReplaceTheNth](#replacethenth)  
 [IndexOfNth](#indexofnth)  
 [DateTimeFormatStringToRegex](#datetimeformatstringtoregex)  
+[IsTrueFalse](#istruefalse)  
+[IsEmail](#isemail)  
 
 **[NumberHelper](#numberhelper)**  
-[NearlyEqual](#nearlyequal)  
+[IsNearlyEqual](#isnearlyequal)  
 
 **[RandomHelper](#randomhelper)**  
 [RandomInt](#randomint)  
+[RandomLong](#randomlong)  
 [RandomFloat](#randomfloat)  
 [RandomDouble](#randomdouble)  
 [RandomDecimal](#randomdecimal)  
 [RandomLowerChar](#randomlowerchar)  
 [RandomUpperChar](#randomupperchar)  
+[RandomChar](#randomchar)  
 [RandomString](#randomstring)  
 
 ## StringHelper
