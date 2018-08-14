@@ -3,10 +3,12 @@
 [ReplaceFirst](#replacefirst)  
 [ReplaceAllButFirst](#replaceallbutfirst)  
 [ReplaceTheNth](#replacethenth)  
+[ReplaceAllButNth](#replaceallbutnth)  
 [IndexOfNth](#indexofnth)  
 [DateTimeFormatStringToRegex](#datetimeformatstringtoregex)  
 [IsTrueFalse](#istruefalse)  
 [IsEmail](#isemail)  
+[IsHtml](#ishtml)  
 
 **[NumberHelper](#numberhelper)**  
 [IsNearlyEqual](#isnearlyequal)  
