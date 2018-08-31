@@ -1,0 +1,10 @@
+## Table Of Contents
+[RandomChar](#randomchar)  
+[RandomDecimal](#randomdecimal)  
+[RandomDouble](#randomdouble)  
+[RandomFloat](#randomfloat)  
+[RandomInt](#randomint)  
+[RandomLong](#randomlong)  
+[RandomLowerChar](#randomlowerchar)  
+[RandomString](#randomstring)  
+[RandomUpperChar](#randomupperchar)  
