@@ -15,3 +15,5 @@ For more examples and information, because UtilitySharp can do *way* more than t
 [TimeHelper](https://github.com/Mason32NZ/UtilitySharp/wiki/TimeHelper)  
 [RandomHelper](https://github.com/Mason32NZ/UtilitySharp/wiki/RandomHelper)  
 [NumberHelper](https://github.com/Mason32NZ/UtilitySharp/wiki/NumberHelper)  
+  
+*Last updated for v3.0.3*
