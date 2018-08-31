@@ -6,7 +6,6 @@
 [IsBoolean](#isboolean)  
 [IsEmail](#isemail)  
 [IsHtml](#ishtml)  
-[IsTrueFalse](#istruefalse)  
 [ListToString](#listtostring)  
 [ReplaceAllButFirst](#replaceallbutfirst)  
 [ReplaceAllButNth](#replaceallbutnth)  
